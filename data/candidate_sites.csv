@@ -1,0 +1,3 @@
+site,reachable_households,overlapping_households,forecast_sales_m,transferred_sales_m,contribution_margin,annual_fixed_cost_m
+A,80000,50000,50,20,0.25,5.0
+B,55000,10000,40,5,0.25,4.5

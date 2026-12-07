@@ -1,0 +1,3 @@
+site,reachable_households,overlapping_households,newly_covered_households,overlap_rate,incremental_sales_m,operating_contribution_m
+B,55000,10000,45000,0.1818,35.0,4.25
+A,80000,50000,30000,0.625,30.0,2.5

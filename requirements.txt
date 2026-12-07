@@ -1,0 +1,2 @@
+# Everything else (csv, pathlib, sqlite3, math) is in the Python standard library.
+matplotlib>=3.7
