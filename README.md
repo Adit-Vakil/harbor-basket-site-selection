@@ -15,7 +15,7 @@ households. The recommendation flips to A only if A's transferred sales turn out
 ## 1. Setup and run
 
 ```bash
-cd "Walmart Project"
+cd harbor-basket-site-selection
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt     # only matplotlib; everything else is standard library
